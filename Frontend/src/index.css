@@ -1,0 +1,10 @@
+#root{
+    height: 100svh;
+    width: 100%;
+    background-color: white;
+    overflow-x: hidden;
+  
+}
+body{
+  margin: 0px;
+}

@@ -1,0 +1,380 @@
+.MainHome{
+    height: 100%;
+    width: 100%;
+  
+    display: flex;
+   
+}
+.NavBarMain{
+    height: 100%;
+    width: 18%;
+    background-color: #393939;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    -webkit-box-shadow: 6px 1px 11px 0px rgba(168,165,168,1);
+    -moz-box-shadow: 6px 1px 11px 0px rgba(168,165,168,1);
+    box-shadow: 6px 1px 11px 0px rgba(168,165,168,1);
+   
+}
+.TweetsPage{
+    height: 100%;
+    width: 82%;
+    display: flex;
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    
+   
+}
+.NavBarLogo{
+     width: 100%;
+     height: 12%;
+     background-image: url('./images/logoc.png');
+     background-size: 89%;
+     background-repeat: no-repeat;
+}
+.NavOption1{
+    width: 100%;
+    height: 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    transition: all 0.1s;
+    cursor: pointer;
+}
+.NavOption1:hover{
+    background-color: aliceblue;
+    color: black;
+
+}
+.HeaderTweet{
+    width: 100%;
+    height: 8%;
+    background-color: #393939 ;
+    display: flex;
+    justify-content: end;
+}
+.SlidingNav{
+      position: absolute;
+      background-color: #393939;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      overflow: hidden;
+      z-index: 9999;
+     
+}
+.NavButton{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 8%;
+    height: 100%;
+    margin-right: 3px;
+    display: none;
+
+}
+.ProfilePhoto{
+    width: 100%;
+    height: 210px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.ProfileShow{
+     width: 100%;
+     height: 100%;
+     display: flex;
+   
+}
+.SlideNavButton{
+    height:  96%;
+    width: 100%;
+    margin-top: 5px;
+    background-color: transparent;
+    color: white;
+    border: 0px solid black;
+    cursor: pointer;
+    font-size: 25px;
+}
+.ProCricle{
+    width: 75px;
+    height: 100%;
+  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.CricleShow{
+       width: 40px;
+       height: 70%;
+       border-radius: 100%;
+       background-color: azure;
+       overflow: hidden;
+}
+.UserDetails1{
+     width: 30%;
+     height: 100%;
+     color: aliceblue;
+     display: flex;
+    
+     align-items: center;
+}
+.dialogOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .dialogBox {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.3);
+    width: 400px;
+    max-width: 90%;
+  }
+  
+  .dialogButtons {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 10px;
+  }
+  
+  .dialogButtons button {
+    padding: 8px 16px;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+  
+  .dialogButtons button:hover {
+    background-color: #0056b3;
+  }
+  
+  .placeholderCircle {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background-color: lightgray;
+  }
+  .ContentArea{
+      
+       justify-content: center;
+       align-items: center;
+       width: 100%;
+       height: 92%;
+  }
+  .ContentAreaProfile{
+      display: flex;
+      justify-content: center;
+     
+      width: 100%;
+      height: 92%;
+      overflow: scroll;
+
+  }
+  .container{
+      overflow: scroll;
+      overflow-x: hidden;
+      width: 90%;
+  }
+  .container::-webkit-scrollbar{
+    display: none;
+  }
+  .ContentAreaProfile::-webkit-scrollbar{
+    display: none;
+  }
+  .profilepic{
+    width:200px;
+    height: 200px;
+    border-radius: 100px;
+    border: 2px solid black;
+    overflow: hidden;
+  }
+  .m1{
+    width: 100%;
+  }
+  .m2{
+     width: 50%;
+   
+  }
+  .rounded-circle{
+     border-radius: 120%;
+     width: 260px;
+  }
+  .m3{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+  }
+  .m4{
+      margin-top: 50px;
+      width: 270px;
+      height: 270px;
+  }
+ 
+
+ .m9{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-left: 170px;
+ }
+ .m6{
+  width: 200%;
+ }
+ .n2{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+ }
+
+
+.form__group {
+  position: relative;
+  padding: 15px 0 0;
+  margin-top: 10px;
+  width: 50%;
+}
+
+.form__field {
+  font-family: inherit;
+  width: 200%;
+  border: 0;
+  border: 0px solid black;
+  border-bottom: 2px solid gray;
+  outline: 0;
+  font-size: 1.3rem;
+  
+  color: black;
+  padding: 7px 0;
+  background: transparent;
+  transition: border-color 0.2s;
+
+  &::placeholder {
+    color: transparent;
+  }
+ 
+
+  &:placeholder-shown ~ .form__label {
+    font-size: 1.3rem;
+    cursor: text;
+    top: 20px;
+  }
+
+  &:required,
+  &:invalid {
+    box-shadow: none;
+  }
+
+  &:focus {
+    ~ .form__label {
+      color: black;
+      font-weight: 700;    
+      top: 0;
+      font-size: 1rem;
+      transition: 0.2s;
+    }
+    padding-bottom: 6px;  
+    font-weight: 700;
+    border-width: 3px;
+
+    border-image-slice: 1;
+  }
+}
+
+.form__label {
+  position: absolute;
+  top: 0;
+  display: block;
+  transition: 0.2s;
+  font-size: 1rem;
+  color: gray;
+}
+.m11{
+  margin-right: 370px;
+}
+
+@media screen and (max-width: 840px) {
+    .NavBarMain {
+      width: 0%;
+    }
+    .TweetsPage{
+        width: 100%;
+    }
+    .NavButton{
+        display: flex;
+    }
+    .ProfileShow{
+        width: 92%;
+    }
+    .m4{
+      margin-top: 0px;
+  }
+  
+
+ 
+@media screen and (max-width: 1000px) {
+  .m2{
+    width: 100%;
+  
+ }
+ .m4{
+  margin-top: 0px;
+ 
+  overflow: hidden;
+
+}
+.m6{
+  width: 100%;
+ }
+ .m11{
+  margin-right: 0px;
+}
+
+}
+.n1{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   flex-direction: column;
+}
+.form__field{
+  width: 100%;
+}
+
+
+  }  
+
+@media (max-width: 768px) {
+  .ContentAreaProfile .row {
+    flex-direction: column; 
+  }
+
+  .ContentAreaProfile .col-md-4, 
+  .ContentAreaProfile .col-md-8 {
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 576px) {
+  .form__group {
+    width: 100%; 
+  }
+}
+
+

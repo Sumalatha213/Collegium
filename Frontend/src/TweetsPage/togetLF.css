@@ -1,0 +1,41 @@
+.image{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+.form-button {
+    font-size: 1rem;
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    margin: 0 20px;
+}
+
+.form-button:hover {
+    cursor: pointer;
+    background-color: #0056b3;
+}
+
+.button-group{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+.group_cards{
+    width: 100%;
+    min-height: 100%; 
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    padding: 10px;
+}
+.individual_cards{
+    width: 50%;
+    min-height: 100px;
+}
+
+
+

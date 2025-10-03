@@ -1,0 +1,287 @@
+.Donations-Main{
+      width: 100%;
+      height: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+}
+.Donations-Header{
+    width: 100%;
+    height: 10%;
+  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.custom-btn {
+    margin-top: 10px;
+    width: 130px;
+    height: 40px;
+    padding: 10px 25px;
+    border: 2px solid #000;
+    font-family: 'Lato', sans-serif;
+    font-weight: 500;
+    background: transparent;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    display: inline-block;
+  }
+.Heading-don{
+      width: 75%;
+      height: 100%;
+      display: flex;
+      justify-content: start;
+      align-items: center;
+    
+}
+.Don-add{
+     width: 25%;
+     height: 100%;
+     display: flex;
+     justify-content: center;
+     overflow: hidden;
+     margin-right: 10px;
+
+}
+.space6{
+      margin-left: 50px;
+      font-size: 25px;
+}
+.btn-6 {
+    background: rgb(98, 98, 98);
+   color: #fff;
+   line-height: 42px;
+   padding: 0;
+   border: none;
+ }
+ .btn-6 span {
+   position: relative;
+   display: block;
+   width: 100%;
+   height: 100%;
+ }
+ .btn-6:before,
+ .btn-6:after {
+   position: absolute;
+   content: "";
+   height: 0%;
+   width: 2px;
+   background: #000;
+ }
+ .btn-6:before {
+   right: 0;
+   top: 0;
+   transition: all 500ms ease;
+ }
+ .btn-6:after {
+   left: 0;
+   bottom: 0;
+   transition: all 500ms ease;
+ }
+ .btn-6:hover{
+   color: #000;
+   background: transparent;
+ }
+ .btn-6:hover:before {
+   transition: all 500ms ease;
+   height: 100%;
+ }
+ .btn-6:hover:after {
+   transition: all 500ms ease;
+   height: 100%;
+ }
+ .btn-6 span:before,
+ .btn-6 span:after {
+   position: absolute;
+   content: "";
+   background: #000;
+ }
+ .btn-6 span:before {
+   left: 0;
+   top: 0;
+   width: 0%;
+   height: 2px;
+   transition: all 500ms ease;
+ }
+ .btn-6 span:after {
+   right: 0;
+   bottom: 0;
+   width: 0%;
+   height: 2px;
+   transition: all 500ms ease;
+ }
+ .btn-6 span:hover:before {
+   width: 100%;
+ }
+ .btn-6 span:hover:after {
+   width: 100%;
+ }
+ .Donations-Content{
+     width: 95%;
+     height: 90%;
+     overflow: scroll;
+ }
+ .Donations-Content::-webkit-scrollbar{
+     display: none;
+ }
+ .container{
+    width: 90%;
+ }
+ /* Overall dialog styles */
+.dialog-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000; /* Higher than other elements */
+  }
+  
+  .dialog-box {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 500px; /* Limit maximum width */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    position: relative;
+    overflow: scroll;
+  }
+  
+  /* Input field styles */
+  .form-group {
+    margin-bottom: 15px; /* Spacing between fields */
+  }
+  
+  .form-group label {
+    display: block; /* Make label block to stack with input */
+    margin-bottom: 5px; /* Spacing between label and input */
+    font-weight: bold;
+  }
+  
+  .form-group input {
+    width: 100%; /* Full width */
+    padding: 10px; /* Spacing inside input */
+    border: 1px solid #ccc; /* Border style */
+    border-radius: 5px; /* Rounded corners */
+    font-size: 16px; /* Font size */
+  }
+  
+  /* Button styles */
+  .form-buttons {
+    display: flex;
+    justify-content: space-between; /* Space buttons apart */
+  }
+  
+/* Donation card styling */
+.donation-card {
+  display: flex;
+  align-items: center;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.2s;
+  margin-bottom: 20px; /* Add margin between cards */
+}
+
+.donation-card:hover {
+  transform: scale(1.05);
+}
+
+/* Donation image styling - on the left */
+.donation-card img {
+  width: 150px; /* Set fixed width for the image */
+  height: 150px; /* Set fixed height for the image */
+  object-fit: cover;
+  border-radius: 6px;
+  margin-right: 20px;
+  text-align: center; /* Space between image and text */
+}
+
+/* Donation content (center) */
+.donation-content {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column; /* Take available space */
+}
+
+.donation-content h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #333;
+}
+.okkk1{
+   justify-content: center;
+   align-items: center;
+}
+
+.donation-content p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+/* Donation button */
+
+
+/* Responsive adjustments */
+@media screen and (max-width: 768px) {
+  .donation-card {
+    flex-direction: column; /* Stack items vertically on smaller screens */
+    align-items: center; /* Align items to the left */
+  }
+
+  .donation-card img {
+    width: 100%; /* Make the image responsive */
+    height: auto; /* Adjust height automatically based on width */
+    margin-bottom: 20px; /* Add space below the image */
+    margin-right: 0; /* Remove right margin */
+  }
+
+  .donation-content {
+    width: 100%; /* Make content take full width */
+    margin-bottom: 15px; /* Add some space between content and button */
+  }
+
+  .donation-card button {
+    align-self: stretch; /* Make the button full width */
+    text-align: center; /* Center the text in the button */
+  }
+}
+.koo1{
+   margin-right: 10px;
+}
+.donation-card img {
+  width: 100px; /* Fixed width for images */
+  height: 100px; /* Fixed height for images */
+  object-fit: cover; /* Cover to maintain aspect ratio while filling the area */
+  margin-right: 10px; /* Space between image and text */
+}
+@media screen and (max-width: 360px){
+   .Heading-don{
+    width: 50%;
+    margin-bottom: 10px;
+   
+   }
+   .Don-add{
+    width: 60%;
+    margin-bottom: 10px;
+   }
+   .space6{
+    margin-left: 10px;
+   }
+}
